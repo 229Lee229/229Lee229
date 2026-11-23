@@ -5,3 +5,4 @@ Here are some practical things I've built since I started vibe coding:
 | | Project / 项目 | Description / 说明 |
 | --- | --- | --- |
 | 🛠️ | [Embedded Async Error Log](https://github.com/229Lee229/embedded-async-error-log)<br>嵌入式异步错误日志 | Queues error events in RAM for background output over UART DMA. Includes porting guides for STM32, GD32, and other MCUs.<br>把错误事件快速写入 RAM 队列，后台再通过 UART DMA 输出。附 STM32、GD32 和其他 MCU 的移植说明。<br>[Porting Guide / 移植指南](https://github.com/229Lee229/embedded-async-error-log/blob/main/docs/porting.md) |
+| 🔌 | [Non-blocking UART DMA Debug Print](https://github.com/229Lee229/embedded-async-error-log/blob/main/docs/uart-dma-debug-print.md)<br>UART DMA 非阻塞调试打印 | Queues complete debug messages in a RAM ring buffer and sends them in the background using UART DMA.<br>将整条调试信息放入 RAM 环形队列，由 UART DMA 在后台分段发送。 |
